@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    background-color: black;
+}
+
+.font-teko {
+  font-family: var(--font-teko), sans-serif;
+}
+
+.text-primary {
+    color: #3EE777;
+}
+
+.bg-primary {
+    background-color: #3EE777;
+}
